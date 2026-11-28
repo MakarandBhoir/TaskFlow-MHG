@@ -1,0 +1,17 @@
+name: 06-Sixth-Workflow
+on:
+  push:
+    branches: [ "main" ]
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        java: [11, 17, 21, 25]
+    runs-on: ubuntu-latest
+    steps:
+      - name: print java version
+        run: echo "Java version: ${{ matrix.java }}"
+    
