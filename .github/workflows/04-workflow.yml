@@ -1,0 +1,13 @@
+name: 04-Fourth-Workflow
+on:
+  push:
+    branches: [ "main" ]
+    paths: ["src/**"]
+
+jobs:
+  deploy:
+  runs-on: ubuntu-latest
+  environment: prod
+  steps:
+    - name: Deploy
+      run: echo "Deploying taskflow.jar to Azure..."
