@@ -1,0 +1,22 @@
+name: 03-Third-Workflow
+on:
+  push:
+    branches: [ "main" ]
+    paths: ["src/**"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Build the project
+        run: mvn clean package
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v3
+        with:
+          name: taskflow
+          path: target/taskflow.jar
+
