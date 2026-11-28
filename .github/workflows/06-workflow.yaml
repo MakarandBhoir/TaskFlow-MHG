@@ -13,5 +13,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: print java version
-        run: echo "Java version: ${{ matrix.java }}"
+        run: echo "Java version = ${{ matrix.java }}"
     
