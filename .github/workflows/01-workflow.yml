@@ -1,0 +1,14 @@
+name: 01-First-Workflow
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  jobA:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run a one-line script
+        run: echo Learning GitHub Actions Workflow !!
