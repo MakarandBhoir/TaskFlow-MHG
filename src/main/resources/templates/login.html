@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments/layout :: head('Log in')}"></head>
+<body>
+<header th:replace="~{fragments/layout :: header}"></header>
+
+<main class="container login-container">
+    <h1>Log in</h1>
+    <div class="card">
+        <p id="login-notice">Login is not available yet. TaskFlow does not currently support accounts.</p>
+        <fieldset disabled aria-describedby="login-notice">
+            <label for="username">Username</label>
+            <input id="username" name="username" type="text" autocomplete="username">
+
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" autocomplete="current-password">
+
+            <div class="form-actions">
+                <button type="button" class="btn">Log in</button>
+            </div>
+        </fieldset>
+    </div>
+</main>
+</body>
+</html>

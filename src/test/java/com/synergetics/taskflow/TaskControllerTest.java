@@ -27,7 +27,18 @@ class TaskControllerTest {
         mvc.perform(get("/"))
                 .andExpect(status().isOk())
                 .andExpect(view().name("tasks/list"))
-                .andExpect(content().string(containsString("My tasks")));
+                .andExpect(content().string(containsString("My tasks")))
+                .andExpect(content().string(containsString("href=\"/login\"")));
+    }
+
+    @Test
+    void loginPageExplainsAuthenticationIsUnavailable() throws Exception {
+        mvc.perform(get("/login"))
+                .andExpect(status().isOk())
+                .andExpect(view().name("login"))
+                .andExpect(content().string(containsString("Login is not available yet")))
+                .andExpect(content().string(containsString("<fieldset disabled")))
+                .andExpect(content().string(containsString("type=\"password\"")));
     }
 
     @Test

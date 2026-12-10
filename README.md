@@ -12,6 +12,9 @@ GitHub Actions (GH-200) sessions. Data is held in memory, so there is nothing to
     mvn spring-boot:run
 Open http://localhost:8080 - health check at http://localhost:8080/actuator/health
 
+The login page is a placeholder: accounts and authentication are not implemented,
+and tasks remain accessible without signing in.
+
 ## Build and test
     mvn -B verify
 Produces `target/taskflow.jar` (run with `java -jar target/taskflow.jar`).
