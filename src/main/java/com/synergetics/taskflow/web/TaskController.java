@@ -31,6 +31,11 @@ public class TaskController {
         return "tasks/list";
     }
 
+    @GetMapping("login")
+    public String login() {
+        return "login";
+    }
+
     @GetMapping("tasks/new")
     public String newForm(Model model) {
         model.addAttribute("task", new Task());
